@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="description" content="Rekomendasi film dari matriks rating 5×6: cosine co-rated, prediksi berbobot, dan Lab Matriks.">
+  <title>Proyeksi — Rekomendasi Film Aljabar Matriks</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo-wdth.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke konten</a>
+  <header class="top">
+    <div class="top__in">
+      <a class="brand" href="#/" aria-label="Proyeksi, beranda">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M8 5v14M16 5v14M3 12h18"/></svg>
+        <span>Proyeksi</span>
+      </a>
+      <nav class="nav" aria-label="Halaman">
+        <a href="#/" data-nav="home">Katalog</a>
+        <a href="#/lab" data-nav="lab">Lab Matriks</a>
+      </nav>
+      <div class="profiles" role="radiogroup" aria-label="Profil pengguna" id="profiles"></div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="view-home" class="view" hidden>
+      <div class="hero">
+        <div class="hero__text">
+          <p class="hero__kicker" id="heroKicker"></p>
+          <h1 class="hero__title" id="heroTitle">Film berikutnya, dihitung dari matriks.</h1>
+          <dl class="hero__facts" id="heroFacts"></dl>
+        </div>
+        <a class="hero__matrix" href="#/lab" id="heroMatrix" aria-label="Buka Lab Matriks"></a>
+      </div>
+
+      <section class="rail" aria-labelledby="railTitle" id="rail">
+        <div class="sec-head">
+          <h2 id="railTitle">Untuk Kamu</h2>
+          <a class="link" href="#/lab/prediksi">Lihat hitungan</a>
+        </div>
+        <div class="rail__list" id="railList"></div>
+      </section>
+
+      <section class="catalog" aria-labelledby="catTitle">
+        <div class="sec-head">
+          <h2 id="catTitle">Katalog</h2>
+          <span class="count" id="catCount"></span>
+        </div>
+        <div class="controls">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="q" type="search" placeholder="Judul atau sutradara" autocomplete="off" aria-label="Cari film">
+          </label>
+          <label class="select"><span>Suasana</span>
+            <select id="mood" aria-label="Suasana"><option value="">Semua</option></select>
+          </label>
+          <label class="select"><span>Urut</span>
+            <select id="sort" aria-label="Urutan">
+              <option value="imdb">Rating IMDb</option>
+              <option value="new">Tahun terbaru</option>
+              <option value="old">Tahun terlama</option>
+              <option value="title">Judul A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="chips" id="genres" role="group" aria-label="Genre"></div>
+        <div class="grid" id="grid" aria-live="polite"></div>
+      </section>
+
+      <section class="shelf" aria-labelledby="shelfTitle">
+        <div class="sec-head">
+          <h2 id="shelfTitle">Rak</h2>
+          <div class="tabs" role="tablist" id="shelfTabs"></div>
+        </div>
+        <div class="shelf__list" id="shelfList"></div>
+      </section>
+    </section>
+
+    <section id="view-lab" class="view" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <p>Poster: berkas resmi via Wikipedia · Rating: dataset IMDb <span id="fetchedAt"></span> · <a href="https://github.com/by48y/sistem-rekomendasi-film-matriks/blob/main/POSTERS.md" rel="noopener">Sumber lengkap</a></p>
+  </footer>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/vendor/gsap.min.js" defer></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
