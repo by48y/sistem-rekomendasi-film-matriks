@@ -2,6 +2,10 @@
 
 Aplikasi rekomendasi film berbasis aljabar linear (cosine similarity *co-rated* & prediksi rating berbobot) dengan halaman **Lab Matriks** yang memperlihatkan seluruh perhitungan langkah demi langkah.
 
+- **Demo publik (GitHub Pages):** https://by48y.github.io/sistem-rekomendasi-film-matriks/
+- **Repositori:** https://github.com/by48y/sistem-rekomendasi-film-matriks
+- **Siap deploy serverless (Vercel):** `api/recommend.js` & `api/lab.js` + `vercel.json` (tinggal hubungkan repo ke Vercel untuk runtime Node serverless; pada GitHub Pages statis, frontend otomatis memakai modul `engine/http.js` yang sama).
+
 ## Struktur Proyek
 
 ```

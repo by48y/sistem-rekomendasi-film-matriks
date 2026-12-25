@@ -150,7 +150,7 @@ export function createHome({ state, getFilms, getRec, getRecError, isRecLoading,
     }
 
     const firstFilm = filmByCode(top[0].item);
-    if (firstFilm) applyPosterTint('/' + firstFilm.poster);
+    if (firstFilm) applyPosterTint('./' + firstFilm.poster);
 
     let html = top.map((item, idx) => {
       const film = filmByCode(item.item);
@@ -166,7 +166,7 @@ export function createHome({ state, getFilms, getRec, getRecError, isRecLoading,
       return `
         <button type="button" class="pick" data-open="${esc(film.id)}">
           <div class="pick__poster">
-            <img src="/${esc(film.poster)}" alt="Poster ${esc(film.title)}" width="${film.posterW}" height="${film.posterH}">
+            <img src="./${esc(film.poster)}" alt="Poster ${esc(film.title)}" width="${film.posterW}" height="${film.posterH}">
             <span class="pick__rank">#${idx + 1} · ${item.item}</span>
           </div>
           <div>
@@ -196,7 +196,7 @@ export function createHome({ state, getFilms, getRec, getRecError, isRecLoading,
     return `
       <button type="button" class="film" data-open="${esc(f.id)}">
         <div class="film__poster">
-          <img src="/${esc(f.poster)}" alt="Poster ${esc(f.title)}" width="${f.posterW}" height="${f.posterH}" loading="${eager ? 'eager' : 'lazy'}">
+          <img src="./${esc(f.poster)}" alt="Poster ${esc(f.title)}" width="${f.posterW}" height="${f.posterH}" loading="${eager ? 'eager' : 'lazy'}">
           ${f.core ? `<span class="tag-core">${f.core}</span>` : ''}
           ${fav || wl ? `<span class="film__marks">${fav ? `<span>${ICON.heart}</span>` : ''}${wl ? `<span>${ICON.bookmark}</span>` : ''}</span>` : ''}
         </div>
@@ -314,7 +314,7 @@ export function createHome({ state, getFilms, getRec, getRecError, isRecLoading,
       </div>
       <div class="sheet__body">
         <div class="sheet__head">
-          <img src="/${esc(film.poster)}" alt="Poster ${esc(film.title)}" width="${film.posterW}" height="${film.posterH}">
+          <div class="sheet__poster"><img src="./${esc(film.poster)}" alt="Poster ${esc(film.title)}"></div>
           <div>
             <h2 id="sheetTitle">${esc(film.title)}</h2>
             ${film.original && film.original !== film.title ? `<p class="sheet__orig">${esc(film.original)}</p>` : ''}
@@ -347,7 +347,7 @@ export function createHome({ state, getFilms, getRec, getRecError, isRecLoading,
           <button type="button" class="btn" data-list="watchlist" aria-pressed="${wl}">${ICON.bookmark}<span>${wl ? 'Di Tonton Nanti' : 'Tonton nanti'}</span></button>
         </div>
         ${colBlock}
-        <p class="src">Poster: <a href="${esc(film.source.file)}" target="_blank" rel="noopener">Wikipedia</a> · Info: <a href="${esc(film.source.wikidata)}" target="_blank" rel="noopener">Wikidata</a></p>
+        <p class="src">Poster: <a href="${esc(film.source.file)}" target="_blank" rel="noopener">${film.source.tmdb ? 'TMDB' : 'Wikipedia'}</a> · Info: <a href="${esc(film.source.wikidata)}" target="_blank" rel="noopener">Wikidata</a></p>
       </div>
     `;
   }

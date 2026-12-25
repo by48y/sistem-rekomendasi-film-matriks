@@ -179,29 +179,32 @@ export function createLab({ state, getFilms, getLab, getLabMs, getLabError, isLa
   }
 
   function renderPlot(transform, activeUser) {
-    const W = 380, H = 260, padL = 40, padB = 34, padT = 18, padR = 18;
+    const W = 380, H = 264, padL = 40, padB = 38, padT = 24, padR = 24;
     const iw = W - padL - padR, ih = H - padT - padB;
     const sx = (x) => padL + (x / 5) * iw;
     const sy = (y) => padT + ih - (y / 5) * ih;
     const grid = [0, 1, 2, 3, 4, 5].map((k) => `
       <line class="grid-l" x1="${sx(k)}" y1="${padT}" x2="${sx(k)}" y2="${padT + ih}"/>
       <line class="grid-l" x1="${padL}" y1="${sy(k)}" x2="${padL + iw}" y2="${sy(k)}"/>
-      <text x="${sx(k)}" y="${H - 16}" text-anchor="middle">${k}</text>
+      <text x="${sx(k)}" y="${H - 18}" text-anchor="middle">${k}</text>
       <text x="${padL - 10}" y="${sy(k) + 4}" text-anchor="end">${k}</text>
     `).join('');
 
-    // Offset ringan untuk label yang bertumpuk (mis. C dan E sama-sama di (1, 4.67))
     const seen = new Map();
     const pts = transform.points.map((pt) => {
       const key = `${pt.xy[0].toFixed(2)},${pt.xy[1].toFixed(2)}`;
       const dup = seen.get(key) || 0;
       seen.set(key, dup + 1);
-      const x = sx(pt.xy[0]), y = sy(pt.xy[1]);
+      const cx = sx(pt.xy[0]) + (dup ? 3 : 0);
+      const cy = sy(pt.xy[1]) + (dup ? 3 : 0);
       const me = pt.user === activeUser;
-      const dy = dup ? 16 : -10;
+      const flipLeft = pt.xy[0] > 2.8;
+      const lx = flipLeft ? cx - 10 : cx + 10;
+      const anchor = flipLeft ? 'end' : 'start';
+      const dy = dup ? 15 : (pt.xy[1] < 0.6 ? -10 : -8);
       return `
-        <circle class="pt${me ? ' me' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${me ? 6.5 : 5}"/>
-        <text class="lbl" x="${(x + 9).toFixed(1)}" y="${(y + dy).toFixed(1)}">${pt.user} (${fmt(pt.xy[0], 1)}; ${fmt(pt.xy[1], 1)})</text>
+        <circle class="pt${me ? ' me' : ''}" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${me ? 6 : 4.8}"/>
+        <text class="lbl" x="${lx.toFixed(1)}" y="${(cy + dy).toFixed(1)}" text-anchor="${anchor}">${pt.user} (${fmt(pt.xy[0], 1)}; ${fmt(pt.xy[1], 1)})</text>
       `;
     }).join('');
 
@@ -210,7 +213,7 @@ export function createLab({ state, getFilms, getLab, getLabMs, getLabError, isLa
         ${grid}
         <line class="ax" x1="${padL}" y1="${padT + ih}" x2="${padL + iw}" y2="${padT + ih}"/>
         <line class="ax" x1="${padL}" y1="${padT}" x2="${padL}" y2="${padT + ih}"/>
-        <text x="${padL + iw / 2}" y="${H - 2}" text-anchor="middle">${esc(transform.axes[0])} →</text>
+        <text x="${padL + iw / 2}" y="${H - 3}" text-anchor="middle">${esc(transform.axes[0])} →</text>
         <text x="12" y="${padT + ih / 2}" text-anchor="middle" transform="rotate(-90 12 ${padT + ih / 2})">${esc(transform.axes[1])} →</text>
         ${pts}
       </svg>
@@ -422,7 +425,7 @@ export function createLab({ state, getFilms, getLab, getLabMs, getLabError, isLa
         <label class="qe${changed ? ' chg' : ''}" title="${esc(filmTitle(code))}">
           <span>${code}</span>
           <select data-qe="${code}" aria-label="Rating ${p} untuk ${code}">
-            ${[0, 1, 2, 3, 4, 5].map((n) => `<option value="${n}" ${n === v ? 'selected' : ''}>${n === 0 ? '· (0)' : n}</option>`).join('')}
+            ${[0, 1, 2, 3, 4, 5].map((n) => `<option value="${n}" ${n === v ? 'selected' : ''}>${n === 0 ? '·' : n}</option>`).join('')}
           </select>
         </label>
       `;

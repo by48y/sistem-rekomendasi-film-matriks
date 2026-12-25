@@ -94,13 +94,14 @@
    "mood": "Tegang",
    "line": "Keluarga miskin menyusup satu per satu ke rumah keluarga kaya.",
    "imdbId": "tt6751668",
-   "poster": "posters/parasite.png",
-   "posterW": 265,
-   "posterH": 378,
+   "poster": "posters/parasite.jpg",
+   "posterW": 500,
+   "posterH": 750,
    "source": {
-    "file": "https://en.wikipedia.org/wiki/File:Parasite_(2019_film).png",
+    "file": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
     "article": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
-    "wikidata": "https://www.wikidata.org/wiki/Q61448040"
+    "wikidata": "https://www.wikidata.org/wiki/Q61448040",
+    "tmdb": "https://www.themoviedb.org/movie/496243"
    },
    "imdb": 8.5,
    "votes": 1216057
