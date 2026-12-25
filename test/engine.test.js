@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { recommend } from '../engine/recommender.js';
 import { buildLab } from '../engine/lab.js';
 import { handle } from '../engine/http.js';
@@ -51,4 +52,29 @@ test('Skenario 3 · kasus tepi: input salah, profil kosong, sistem singular', ()
   // perkalian manual = definisi
   const A = [[1, 2, 3], [4, 5, 6]];
   assert.deepEqual(matmul(A, transpose(A)).C, [[14, 32], [32, 77]]);
+});
+
+test('Dataset uji · data/dataset-uji-matriks-5x6.json sinkron dengan mesin hitung', () => {
+  const ds = JSON.parse(fs.readFileSync(new URL('../data/dataset-uji-matriks-5x6.json', import.meta.url), 'utf8'));
+  const s1Ref = ds.acuan_pengujian.skenario_1_awal_pengguna_A;
+  const s1Out = recommend(s1Ref.input);
+  assert.deepEqual(s1Out.R, ds.matriks_R0);
+  assert.deepEqual(
+    Object.fromEntries(s1Out.similarities.map((s) => [s.user, r4(s.cos)])),
+    s1Ref.cosine_co_rated
+  );
+  assert.deepEqual(
+    s1Out.top.map((p) => [p.item, r2(p.score)]),
+    s1Ref.rekomendasi_top_3.map((x) => [x.kode, x.prediksi])
+  );
+  const s2Ref = ds.acuan_pengujian.skenario_2_ubah_rating_A_F4_ke_1;
+  const s2Out = recommend(s2Ref.input);
+  assert.deepEqual(
+    Object.fromEntries(s2Out.similarities.map((s) => [s.user, r4(s.cos)])),
+    s2Ref.cosine_co_rated
+  );
+  assert.deepEqual(
+    s2Out.top.map((p) => [p.item, r2(p.score)]),
+    s2Ref.rekomendasi_tersisa.map((x) => [x.kode, x.prediksi])
+  );
 });

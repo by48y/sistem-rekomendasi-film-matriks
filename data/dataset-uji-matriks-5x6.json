@@ -1,0 +1,67 @@
+{
+  "nama": "Dataset Uji Matriks Rating 5x6 — Proyeksi",
+  "deskripsi": "Matriks rating awal terkunci R0 (5 pengguna x 6 film inti) beserta nilai acuan Skenario 1 dan Skenario 2 untuk validasi manual dan pengujian otomatis.",
+  "skala_rating": "1-5 bilangan bulat, 0 berarti belum dinilai",
+  "pengguna": ["A", "B", "C", "D", "E"],
+  "film_inti": [
+    { "kode": "F1", "judul": "Inception", "tahun": 2010, "sumbu_proyeksi": "Aksi · sains" },
+    { "kode": "F2", "judul": "The Dark Knight", "tahun": 2008, "sumbu_proyeksi": "Aksi · sains" },
+    { "kode": "F3", "judul": "Spirited Away", "tahun": 2001, "sumbu_proyeksi": "Drama · animasi" },
+    { "kode": "F4", "judul": "Parasite", "tahun": 2019, "sumbu_proyeksi": "Drama · animasi" },
+    { "kode": "F5", "judul": "Mad Max: Fury Road", "tahun": 2015, "sumbu_proyeksi": "Aksi · sains" },
+    { "kode": "F6", "judul": "La La Land", "tahun": 2016, "sumbu_proyeksi": "Drama · animasi" }
+  ],
+  "matriks_R0": [
+    [5, 4, 0, 0, 3, 0],
+    [5, 5, 4, 0, 2, 3],
+    [1, 2, 5, 5, 0, 4],
+    [4, 4, 0, 3, 5, 2],
+    [2, 1, 4, 5, 0, 5]
+  ],
+  "acuan_pengujian": {
+    "skenario_1_awal_pengguna_A": {
+      "input": { "profile": "A", "overrides": {} },
+      "cosine_co_rated": {
+        "B": 0.9815,
+        "C": 0.9080,
+        "D": 0.9553,
+        "E": 0.9778
+      },
+      "rekomendasi_top_3": [
+        { "peringkat": 1, "kode": "F4", "judul": "Parasite", "prediksi": 4.33 },
+        { "peringkat": 2, "kode": "F3", "judul": "Spirited Away", "prediksi": 4.32 },
+        { "peringkat": 3, "kode": "F6", "judul": "La La Land", "prediksi": 3.50 }
+      ],
+      "modul_eksplorasi": {
+        "gram_A_B": 51,
+        "det_M": -17,
+        "solusi_SPL_w": ["3/17", "1", "9/17"],
+        "verifikasi_M_w": [5, 4, 3],
+        "rank_R": 5,
+        "nullity_R": 1,
+        "eigen_lambda_1": 4.5231,
+        "proyeksi_2D_A": [4.0, 0.0]
+      }
+    },
+    "skenario_2_ubah_rating_A_F4_ke_1": {
+      "input": { "profile": "A", "overrides": { "A": { "F4": 1 } } },
+      "cosine_co_rated": {
+        "B": 0.9815,
+        "C": 0.5071,
+        "D": 0.9308,
+        "E": 0.5353
+      },
+      "rekomendasi_tersisa": [
+        { "peringkat": 1, "kode": "F3", "judul": "Spirited Away", "prediksi": 4.25 },
+        { "peringkat": 2, "kode": "F6", "judul": "La La Land", "prediksi": 3.22 }
+      ]
+    },
+    "skenario_3_kasus_tepi": [
+      { "kasus": "Profil tidak dikenal (Z)", "hasil_diharapkan": "HTTP 400 InputError" },
+      { "kasus": "Kode film tidak dikenal (F9)", "hasil_diharapkan": "HTTP 400 InputError" },
+      { "kasus": "Rating di luar rentang (7)", "hasil_diharapkan": "HTTP 400 InputError" },
+      { "kasus": "Pengguna A menghapus semua rating (cold start)", "hasil_diharapkan": "top kosong, spl null, tanpa NaN" },
+      { "kasus": "Matriks singular [[1,2],[2,4]]", "hasil_diharapkan": "det = 0, singular = true, unique = false" }
+    ]
+  }
+}
