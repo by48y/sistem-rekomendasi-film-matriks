@@ -2,4 +2,7 @@
 .vercel/
 .env*
 *.log
+*.tmp
+Format PA 2026.pdf
+
 
