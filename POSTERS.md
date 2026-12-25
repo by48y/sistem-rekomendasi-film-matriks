@@ -1,0 +1,36 @@
+# Sumber Poster & Data Film
+
+Diambil 2026-12-25 lewat `node scripts/fetch-films.mjs`. Poster disimpan lokal di `public/posters/`, website tidak memuat gambar dari luar.
+
+- Poster: poster rilis resmi dari infobox Wikipedia (berkas non-bebas, dipakai terbatas untuk identifikasi film / tujuan edukasi). Hak cipta milik studio/distributor masing-masing.
+- Tahun, durasi, sutradara, ID IMDb: Wikidata.
+- Rating & jumlah suara: dataset resmi IMDb `title.ratings.tsv.gz` (https://developer.imdb.com/non-commercial-datasets/).
+
+| # | Film | Tahun | IMDb | Berkas poster | Sumber |
+|---|------|-------|------|---------------|--------|
+| 1 | Inception (F1) | 2010 | 8.8 | `posters/inception.jpg` | [file](https://en.wikipedia.org/wiki/File:Inception_(2010)_theatrical_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Inception) Â· [wikidata](https://www.wikidata.org/wiki/Q25188) |
+| 2 | The Dark Knight (F2) | 2008 | 9.1 | `posters/the-dark-knight.jpg` | [file](https://en.wikipedia.org/wiki/File:The_Dark_Knight_(2008_film).jpg) Â· [artikel](https://en.wikipedia.org/wiki/The_Dark_Knight) Â· [wikidata](https://www.wikidata.org/wiki/Q163872) |
+| 3 | Spirited Away (F3) | 2001 | 8.6 | `posters/spirited-away.png` | [file](https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png) Â· [artikel](https://en.wikipedia.org/wiki/Spirited_Away) Â· [wikidata](https://www.wikidata.org/wiki/Q155653) |
+| 4 | Parasite (F4) | 2019 | 8.5 | `posters/parasite.png` | [file](https://en.wikipedia.org/wiki/File:Parasite_(2019_film).png) Â· [artikel](https://en.wikipedia.org/wiki/Parasite_(2019_film)) Â· [wikidata](https://www.wikidata.org/wiki/Q61448040) |
+| 5 | Mad Max: Fury Road (F5) | 2015 | 8.1 | `posters/mad-max-fury-road.jpg` | [file](https://en.wikipedia.org/wiki/File:Mad_Max_Fury_Road.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Mad_Max%3A_Fury_Road) Â· [wikidata](https://www.wikidata.org/wiki/Q1757288) |
+| 6 | La La Land (F6) | 2016 | 8 | `posters/la-la-land.png` | [file](https://en.wikipedia.org/wiki/File:La_La_Land_(film).png) Â· [artikel](https://en.wikipedia.org/wiki/La_La_Land) Â· [wikidata](https://www.wikidata.org/wiki/Q20856802) |
+| 7 | Interstellar | 2014 | 8.7 | `posters/interstellar.jpg` | [file](https://en.wikipedia.org/wiki/File:Interstellar_film_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Interstellar_(film)) Â· [wikidata](https://www.wikidata.org/wiki/Q13417189) |
+| 8 | Blade Runner 2049 | 2017 | 8 | `posters/blade-runner-2049.png` | [file](https://en.wikipedia.org/wiki/File:Blade_Runner_2049_poster.png) Â· [artikel](https://en.wikipedia.org/wiki/Blade_Runner_2049) Â· [wikidata](https://www.wikidata.org/wiki/Q21500755) |
+| 9 | Whiplash | 2014 | 8.5 | `posters/whiplash.jpg` | [file](https://en.wikipedia.org/wiki/File:Whiplash_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Whiplash_(2014_film)) Â· [wikidata](https://www.wikidata.org/wiki/Q15648198) |
+| 10 | Get Out | 2017 | 7.8 | `posters/get-out.png` | [file](https://en.wikipedia.org/wiki/File:Get_Out_poster.png) Â· [artikel](https://en.wikipedia.org/wiki/Get_Out) Â· [wikidata](https://www.wikidata.org/wiki/Q25136235) |
+| 11 | Arrival | 2016 | 7.9 | `posters/arrival.jpg` | [file](https://en.wikipedia.org/wiki/File:Arrival%2C_Movie_Poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Arrival_(film)) Â· [wikidata](https://www.wikidata.org/wiki/Q20382729) |
+| 12 | Her | 2013 | 7.9 | `posters/her.jpg` | [file](https://en.wikipedia.org/wiki/File:Her2013Poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Her_(2013_film)) Â· [wikidata](https://www.wikidata.org/wiki/Q788822) |
+| 13 | The Grand Budapest Hotel | 2014 | 8.1 | `posters/grand-budapest-hotel.png` | [file](https://en.wikipedia.org/wiki/File:The_Grand_Budapest_Hotel.png) Â· [artikel](https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel) Â· [wikidata](https://www.wikidata.org/wiki/Q3521099) |
+| 14 | Dune | 2021 | 8 | `posters/dune.jpg` | [file](https://en.wikipedia.org/wiki/File:Dune_(2021_film).jpg) Â· [artikel](https://en.wikipedia.org/wiki/Dune_(2021_film)) Â· [wikidata](https://www.wikidata.org/wiki/Q60834962) |
+| 15 | Everything Everywhere All at Once | 2022 | 7.7 | `posters/everything-everywhere.jpg` | [file](https://en.wikipedia.org/wiki/File:Everything_Everywhere_All_at_Once.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once) Â· [wikidata](https://www.wikidata.org/wiki/Q83808444) |
+| 16 | Your Name | 2016 | 8.4 | `posters/your-name.png` | [file](https://en.wikipedia.org/wiki/File:Your_Name_poster.png) Â· [artikel](https://en.wikipedia.org/wiki/Your_Name) Â· [wikidata](https://www.wikidata.org/wiki/Q21697406) |
+| 17 | Oppenheimer | 2023 | 8.2 | `posters/oppenheimer.jpg` | [file](https://en.wikipedia.org/wiki/File:Oppenheimer_(film).jpg) Â· [artikel](https://en.wikipedia.org/wiki/Oppenheimer_(film)) Â· [wikidata](https://www.wikidata.org/wiki/Q108839994) |
+| 18 | Knives Out | 2019 | 7.9 | `posters/knives-out.jpeg` | [file](https://en.wikipedia.org/wiki/File:Knives_Out_poster.jpeg) Â· [artikel](https://en.wikipedia.org/wiki/Knives_Out) Â· [wikidata](https://www.wikidata.org/wiki/Q57982486) |
+| 19 | Pulp Fiction | 1994 | 8.8 | `posters/pulp-fiction.jpg` | [file](https://en.wikipedia.org/wiki/File:Pulp_Fiction_(1994)_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Pulp_Fiction) Â· [wikidata](https://www.wikidata.org/wiki/Q104123) |
+| 20 | The Shawshank Redemption | 1994 | 9.3 | `posters/shawshank-redemption.jpg` | [file](https://en.wikipedia.org/wiki/File:ShawshankRedemptionMoviePoster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/The_Shawshank_Redemption) Â· [wikidata](https://www.wikidata.org/wiki/Q172241) |
+| 21 | Hereditary | 2018 | 7.3 | `posters/hereditary.png` | [file](https://en.wikipedia.org/wiki/File:Hereditary.png) Â· [artikel](https://en.wikipedia.org/wiki/Hereditary_(film)) Â· [wikidata](https://www.wikidata.org/wiki/Q47524071) |
+| 22 | Before Sunrise | 1995 | 8.1 | `posters/before-sunrise.jpg` | [file](https://en.wikipedia.org/wiki/File:Before_Sunrise_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Before_Sunrise) Â· [wikidata](https://www.wikidata.org/wiki/Q659609) |
+| 23 | Spider-Man: Into the Spider-Verse | 2018 | 8.4 | `posters/spider-verse.png` | [file](https://en.wikipedia.org/wiki/File:Spider-Man_Into_the_Spider-Verse_poster.png) Â· [artikel](https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse) Â· [wikidata](https://www.wikidata.org/wiki/Q29588607) |
+| 24 | Pengabdi Setan | 2017 | 6.5 | `posters/pengabdi-setan.jpg` | [file](https://en.wikipedia.org/wiki/File:Pengabdi_Setan_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Satan's_Slaves) Â· [wikidata](https://www.wikidata.org/wiki/Q41850450) |
+| 25 | Coco | 2017 | 8.4 | `posters/coco.jpg` | [file](https://en.wikipedia.org/wiki/File:Coco_(2017_film)_poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Coco_(2017_film)) Â· [wikidata](https://www.wikidata.org/wiki/Q5815826) |
+| 26 | Prisoners | 2013 | 8.2 | `posters/prisoners.jpg` | [file](https://en.wikipedia.org/wiki/File:Prisoners2013Poster.jpg) Â· [artikel](https://en.wikipedia.org/wiki/Prisoners_(2013_film)) Â· [wikidata](https://www.wikidata.org/wiki/Q3404003) |

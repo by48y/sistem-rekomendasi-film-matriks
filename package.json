@@ -1,0 +1,13 @@
+﻿{
+  "name": "lab-matriks-film",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistem rekomendasi film berbasis aljabar matriks (cosine co-rated) dengan Lab Matriks.",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test",
+    "fetch:films": "node scripts/fetch-films.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

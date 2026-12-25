@@ -1,0 +1,676 @@
+{
+ "fetchedAt": "2026-12-25",
+ "films": [
+  {
+   "id": "inception",
+   "title": "Inception",
+   "original": "Inception",
+   "core": "F1",
+   "year": 2010,
+   "runtime": 148,
+   "director": "Christopher Nolan",
+   "genres": [
+    "Fiksi Ilmiah",
+    "Aksi"
+   ],
+   "mood": "Tegang",
+   "line": "Pencuri mimpi diminta menanam satu ide, bukan mencurinya.",
+   "imdbId": "tt1375666",
+   "poster": "posters/inception.jpg",
+   "posterW": 220,
+   "posterH": 326,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Inception_(2010)_theatrical_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Inception",
+    "wikidata": "https://www.wikidata.org/wiki/Q25188"
+   },
+   "imdb": 8.8,
+   "votes": 2901533
+  },
+  {
+   "id": "the-dark-knight",
+   "title": "The Dark Knight",
+   "original": "The Dark Knight",
+   "core": "F2",
+   "year": 2008,
+   "runtime": 155,
+   "director": "Christopher Nolan",
+   "genres": [
+    "Aksi",
+    "Kriminal"
+   ],
+   "mood": "Kelam",
+   "line": "Batman berhadapan dengan Joker yang hanya ingin kekacauan.",
+   "imdbId": "tt0468569",
+   "poster": "posters/the-dark-knight.jpg",
+   "posterW": 259,
+   "posterH": 383,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:The_Dark_Knight_(2008_film).jpg",
+    "article": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+    "wikidata": "https://www.wikidata.org/wiki/Q163872"
+   },
+   "imdb": 9.1,
+   "votes": 3263722
+  },
+  {
+   "id": "spirited-away",
+   "title": "Spirited Away",
+   "original": "Spirited Away",
+   "core": "F3",
+   "year": 2001,
+   "runtime": 125,
+   "director": "Hayao Miyazaki",
+   "genres": [
+    "Animasi",
+    "Fantasi"
+   ],
+   "mood": "Hangat",
+   "line": "Chihiro terjebak di pemandian roh dan harus menyelamatkan orang tuanya.",
+   "imdbId": "tt0245429",
+   "poster": "posters/spirited-away.png",
+   "posterW": 265,
+   "posterH": 376,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Spirited_Away_Japanese_poster.png",
+    "article": "https://en.wikipedia.org/wiki/Spirited_Away",
+    "wikidata": "https://www.wikidata.org/wiki/Q155653"
+   },
+   "imdb": 8.6,
+   "votes": 997969
+  },
+  {
+   "id": "parasite",
+   "title": "Parasite",
+   "original": "Parasite",
+   "core": "F4",
+   "year": 2019,
+   "runtime": 132,
+   "director": "Bong Joon-ho",
+   "genres": [
+    "Thriller",
+    "Drama"
+   ],
+   "mood": "Tegang",
+   "line": "Keluarga miskin menyusup satu per satu ke rumah keluarga kaya.",
+   "imdbId": "tt6751668",
+   "poster": "posters/parasite.png",
+   "posterW": 265,
+   "posterH": 378,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Parasite_(2019_film).png",
+    "article": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q61448040"
+   },
+   "imdb": 8.5,
+   "votes": 1216057
+  },
+  {
+   "id": "mad-max-fury-road",
+   "title": "Mad Max: Fury Road",
+   "original": "Mad Max: Fury Road",
+   "core": "F5",
+   "year": 2015,
+   "runtime": 120,
+   "director": "George Miller",
+   "genres": [
+    "Aksi",
+    "Fiksi Ilmiah"
+   ],
+   "mood": "Seru",
+   "line": "Pelarian dua jam melintasi gurun, nyaris tanpa jeda.",
+   "imdbId": "tt1392190",
+   "poster": "posters/mad-max-fury-road.jpg",
+   "posterW": 264,
+   "posterH": 378,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Mad_Max_Fury_Road.jpg",
+    "article": "https://en.wikipedia.org/wiki/Mad_Max%3A_Fury_Road",
+    "wikidata": "https://www.wikidata.org/wiki/Q1757288"
+   },
+   "imdb": 8.1,
+   "votes": 1231691
+  },
+  {
+   "id": "la-la-land",
+   "title": "La La Land",
+   "original": "La La Land",
+   "core": "F6",
+   "year": 2016,
+   "runtime": 128,
+   "director": "Damien Chazelle",
+   "genres": [
+    "Musikal",
+    "Romansa"
+   ],
+   "mood": "Hangat",
+   "line": "Pianis jazz dan calon aktris memilih antara cinta dan mimpi.",
+   "imdbId": "tt3783958",
+   "poster": "posters/la-la-land.png",
+   "posterW": 260,
+   "posterH": 385,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:La_La_Land_(film).png",
+    "article": "https://en.wikipedia.org/wiki/La_La_Land",
+    "wikidata": "https://www.wikidata.org/wiki/Q20856802"
+   },
+   "imdb": 8,
+   "votes": 788361
+  },
+  {
+   "id": "interstellar",
+   "title": "Interstellar",
+   "original": "Interstellar",
+   "core": null,
+   "year": 2014,
+   "runtime": 169,
+   "director": "Christopher Nolan",
+   "genres": [
+    "Fiksi Ilmiah",
+    "Drama"
+   ],
+   "mood": "Merenung",
+   "line": "Seorang ayah meninggalkan Bumi yang sekarat lewat lubang cacing.",
+   "imdbId": "tt0816692",
+   "poster": "posters/interstellar.jpg",
+   "posterW": 220,
+   "posterH": 326,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Interstellar_film_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Interstellar_(film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q13417189"
+   },
+   "imdb": 8.7,
+   "votes": 2650271
+  },
+  {
+   "id": "blade-runner-2049",
+   "title": "Blade Runner 2049",
+   "original": "Blade Runner 2049",
+   "core": null,
+   "year": 2017,
+   "runtime": 164,
+   "director": "Denis Villeneuve",
+   "genres": [
+    "Fiksi Ilmiah",
+    "Misteri"
+   ],
+   "mood": "Merenung",
+   "line": "Blade runner baru menggali rahasia yang bisa memecah dunia.",
+   "imdbId": "tt1856101",
+   "poster": "posters/blade-runner-2049.png",
+   "posterW": 220,
+   "posterH": 326,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Blade_Runner_2049_poster.png",
+    "article": "https://en.wikipedia.org/wiki/Blade_Runner_2049",
+    "wikidata": "https://www.wikidata.org/wiki/Q21500755"
+   },
+   "imdb": 8,
+   "votes": 783346
+  },
+  {
+   "id": "whiplash",
+   "title": "Whiplash",
+   "original": "Whiplash",
+   "core": null,
+   "year": 2014,
+   "runtime": 106,
+   "director": "Damien Chazelle",
+   "genres": [
+    "Drama"
+   ],
+   "mood": "Tegang",
+   "line": "Drummer muda dan pelatih yang menuntut sampai berdarah.",
+   "imdbId": "tt2582802",
+   "poster": "posters/whiplash.jpg",
+   "posterW": 220,
+   "posterH": 326,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Whiplash_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Whiplash_(2014_film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q15648198"
+   },
+   "imdb": 8.5,
+   "votes": 1199427
+  },
+  {
+   "id": "get-out",
+   "title": "Get Out",
+   "original": "Get Out",
+   "core": null,
+   "year": 2017,
+   "runtime": 104,
+   "director": "Jordan Peele",
+   "genres": [
+    "Horor",
+    "Thriller"
+   ],
+   "mood": "Tegang",
+   "line": "Kunjungan ke rumah keluarga pacar berubah jadi jebakan.",
+   "imdbId": "tt5052448",
+   "poster": "posters/get-out.png",
+   "posterW": 258,
+   "posterH": 387,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Get_Out_poster.png",
+    "article": "https://en.wikipedia.org/wiki/Get_Out",
+    "wikidata": "https://www.wikidata.org/wiki/Q25136235"
+   },
+   "imdb": 7.8,
+   "votes": 850519
+  },
+  {
+   "id": "arrival",
+   "title": "Arrival",
+   "original": "Arrival",
+   "core": null,
+   "year": 2016,
+   "runtime": 116,
+   "director": "Denis Villeneuve",
+   "genres": [
+    "Fiksi Ilmiah",
+    "Drama"
+   ],
+   "mood": "Merenung",
+   "line": "Ahli bahasa belajar bicara dengan pendatang dari luar angkasa.",
+   "imdbId": "tt2543164",
+   "poster": "posters/arrival.jpg",
+   "posterW": 220,
+   "posterH": 343,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Arrival%2C_Movie_Poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Arrival_(film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q20382729"
+   },
+   "imdb": 7.9,
+   "votes": 891685
+  },
+  {
+   "id": "her",
+   "title": "Her",
+   "original": "Her",
+   "core": null,
+   "year": 2013,
+   "runtime": 126,
+   "director": "Spike Jonze",
+   "genres": [
+    "Romansa",
+    "Fiksi Ilmiah"
+   ],
+   "mood": "Merenung",
+   "line": "Penulis surat jatuh cinta pada sistem operasinya.",
+   "imdbId": "tt1798709",
+   "poster": "posters/her.jpg",
+   "posterW": 220,
+   "posterH": 314,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Her2013Poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Her_(2013_film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q788822"
+   },
+   "imdb": 7.9,
+   "votes": 739715
+  },
+  {
+   "id": "grand-budapest-hotel",
+   "title": "The Grand Budapest Hotel",
+   "original": "The Grand Budapest Hotel",
+   "core": null,
+   "year": 2014,
+   "runtime": 99,
+   "director": "Wes Anderson",
+   "genres": [
+    "Komedi",
+    "Kriminal"
+   ],
+   "mood": "Ringan",
+   "line": "Concierge dan lobby boy dikejar tuduhan pembunuhan.",
+   "imdbId": "tt2278388",
+   "poster": "posters/grand-budapest-hotel.png",
+   "posterW": 220,
+   "posterH": 344,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:The_Grand_Budapest_Hotel.png",
+    "article": "https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel",
+    "wikidata": "https://www.wikidata.org/wiki/Q3521099"
+   },
+   "imdb": 8.1,
+   "votes": 995813
+  },
+  {
+   "id": "dune",
+   "title": "Dune",
+   "original": "Dune",
+   "core": null,
+   "year": 2021,
+   "runtime": 155,
+   "director": "Denis Villeneuve",
+   "genres": [
+    "Fiksi Ilmiah",
+    "Aksi"
+   ],
+   "mood": "Seru",
+   "line": "Pewaris muda bertahan hidup di planet gurun paling berharga.",
+   "imdbId": "tt1160419",
+   "poster": "posters/dune.jpg",
+   "posterW": 259,
+   "posterH": 384,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Dune_(2021_film).jpg",
+    "article": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q60834962"
+   },
+   "imdb": 8,
+   "votes": 1127964
+  },
+  {
+   "id": "everything-everywhere",
+   "title": "Everything Everywhere All at Once",
+   "original": "Everything Everywhere All at Once",
+   "core": null,
+   "year": 2022,
+   "runtime": 140,
+   "director": "Dan Kwan, Daniel Scheinert",
+   "genres": [
+    "Aksi",
+    "Komedi",
+    "Fiksi Ilmiah"
+   ],
+   "mood": "Seru",
+   "line": "Pemilik binatu menyelamatkan multisemesta di tengah audit pajak.",
+   "imdbId": "tt6710474",
+   "poster": "posters/everything-everywhere.jpg",
+   "posterW": 250,
+   "posterH": 370,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Everything_Everywhere_All_at_Once.jpg",
+    "article": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+    "wikidata": "https://www.wikidata.org/wiki/Q83808444"
+   },
+   "imdb": 7.7,
+   "votes": 669413
+  },
+  {
+   "id": "your-name",
+   "title": "Your Name",
+   "original": "Your Name",
+   "core": null,
+   "year": 2016,
+   "runtime": 106,
+   "director": "Makoto Shinkai",
+   "genres": [
+    "Animasi",
+    "Romansa"
+   ],
+   "mood": "Hangat",
+   "line": "Dua remaja asing bertukar tubuh setiap kali tertidur.",
+   "imdbId": "tt5311514",
+   "poster": "posters/your-name.png",
+   "posterW": 265,
+   "posterH": 376,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Your_Name_poster.png",
+    "article": "https://en.wikipedia.org/wiki/Your_Name",
+    "wikidata": "https://www.wikidata.org/wiki/Q21697406"
+   },
+   "imdb": 8.4,
+   "votes": 413365
+  },
+  {
+   "id": "oppenheimer",
+   "title": "Oppenheimer",
+   "original": "Oppenheimer",
+   "core": null,
+   "year": 2023,
+   "runtime": 180,
+   "director": "Christopher Nolan",
+   "genres": [
+    "Drama"
+   ],
+   "mood": "Kelam",
+   "line": "Fisikawan memimpin proyek bom atom dan menanggung akibatnya.",
+   "imdbId": "tt15398776",
+   "poster": "posters/oppenheimer.jpg",
+   "posterW": 259,
+   "posterH": 384,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Oppenheimer_(film).jpg",
+    "article": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q108839994"
+   },
+   "imdb": 8.2,
+   "votes": 1120883
+  },
+  {
+   "id": "knives-out",
+   "title": "Knives Out",
+   "original": "Knives Out",
+   "core": null,
+   "year": 2019,
+   "runtime": 130,
+   "director": "Rian Johnson",
+   "genres": [
+    "Misteri",
+    "Komedi"
+   ],
+   "mood": "Ringan",
+   "line": "Detektif eksentrik membongkar keluarga kaya setelah sang kakek tewas.",
+   "imdbId": "tt8946378",
+   "poster": "posters/knives-out.jpeg",
+   "posterW": 260,
+   "posterH": 385,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Knives_Out_poster.jpeg",
+    "article": "https://en.wikipedia.org/wiki/Knives_Out",
+    "wikidata": "https://www.wikidata.org/wiki/Q57982486"
+   },
+   "imdb": 7.9,
+   "votes": 900991
+  },
+  {
+   "id": "pulp-fiction",
+   "title": "Pulp Fiction",
+   "original": "Pulp Fiction",
+   "core": null,
+   "year": 1994,
+   "runtime": 154,
+   "director": "Quentin Tarantino",
+   "genres": [
+    "Kriminal"
+   ],
+   "mood": "Seru",
+   "line": "Empat kisah kriminal Los Angeles yang saling bersilangan.",
+   "imdbId": "tt0110912",
+   "poster": "posters/pulp-fiction.jpg",
+   "posterW": 261,
+   "posterH": 385,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Pulp_Fiction_(1994)_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+    "wikidata": "https://www.wikidata.org/wiki/Q104123"
+   },
+   "imdb": 8.8,
+   "votes": 2491256
+  },
+  {
+   "id": "shawshank-redemption",
+   "title": "The Shawshank Redemption",
+   "original": "The Shawshank Redemption",
+   "core": null,
+   "year": 1994,
+   "runtime": 142,
+   "director": "Frank Darabont",
+   "genres": [
+    "Drama"
+   ],
+   "mood": "Hangat",
+   "line": "Bankir dipenjara seumur hidup dan menolak kehilangan harapan.",
+   "imdbId": "tt0111161",
+   "poster": "posters/shawshank-redemption.jpg",
+   "posterW": 248,
+   "posterH": 372,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:ShawshankRedemptionMoviePoster.jpg",
+    "article": "https://en.wikipedia.org/wiki/The_Shawshank_Redemption",
+    "wikidata": "https://www.wikidata.org/wiki/Q172241"
+   },
+   "imdb": 9.3,
+   "votes": 3277511
+  },
+  {
+   "id": "hereditary",
+   "title": "Hereditary",
+   "original": "Hereditary",
+   "core": null,
+   "year": 2018,
+   "runtime": 127,
+   "director": "Ari Aster",
+   "genres": [
+    "Horor"
+   ],
+   "mood": "Kelam",
+   "line": "Duka sebuah keluarga membuka warisan yang mengerikan.",
+   "imdbId": "tt7784604",
+   "poster": "posters/hereditary.png",
+   "posterW": 260,
+   "posterH": 373,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Hereditary.png",
+    "article": "https://en.wikipedia.org/wiki/Hereditary_(film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q47524071"
+   },
+   "imdb": 7.3,
+   "votes": 480719
+  },
+  {
+   "id": "before-sunrise",
+   "title": "Before Sunrise",
+   "original": "Before Sunrise",
+   "core": null,
+   "year": 1995,
+   "runtime": 97,
+   "director": "Richard Linklater",
+   "genres": [
+    "Romansa",
+    "Drama"
+   ],
+   "mood": "Merenung",
+   "line": "Dua orang asing berjalan semalaman menyusuri Wina.",
+   "imdbId": "tt0112471",
+   "poster": "posters/before-sunrise.jpg",
+   "posterW": 248,
+   "posterH": 369,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Before_Sunrise_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Before_Sunrise",
+    "wikidata": "https://www.wikidata.org/wiki/Q659609"
+   },
+   "imdb": 8.1,
+   "votes": 388787
+  },
+  {
+   "id": "spider-verse",
+   "title": "Spider-Man: Into the Spider-Verse",
+   "original": "Spider-Man: Into the Spider-Verse",
+   "core": null,
+   "year": 2018,
+   "runtime": 116,
+   "director": "Peter Ramsey, Rodney Rothman, Bob Persichetti",
+   "genres": [
+    "Animasi",
+    "Aksi"
+   ],
+   "mood": "Seru",
+   "line": "Miles Morales bertemu Spider-Man dari dimensi lain.",
+   "imdbId": "tt4633694",
+   "poster": "posters/spider-verse.png",
+   "posterW": 260,
+   "posterH": 385,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Spider-Man_Into_the_Spider-Verse_poster.png",
+    "article": "https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse",
+    "wikidata": "https://www.wikidata.org/wiki/Q29588607"
+   },
+   "imdb": 8.4,
+   "votes": 830341
+  },
+  {
+   "id": "pengabdi-setan",
+   "title": "Pengabdi Setan",
+   "original": "Satan's Slaves",
+   "core": null,
+   "year": 2017,
+   "runtime": 107,
+   "director": "Joko Anwar",
+   "genres": [
+    "Horor"
+   ],
+   "mood": "Kelam",
+   "line": "Setelah ibu meninggal, sesuatu ikut pulang ke rumah.",
+   "imdbId": "tt7076834",
+   "poster": "posters/pengabdi-setan.jpg",
+   "posterW": 261,
+   "posterH": 382,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Pengabdi_Setan_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Satan's_Slaves",
+    "wikidata": "https://www.wikidata.org/wiki/Q41850450"
+   },
+   "imdb": 6.5,
+   "votes": 14317
+  },
+  {
+   "id": "coco",
+   "title": "Coco",
+   "original": "Coco",
+   "core": null,
+   "year": 2017,
+   "runtime": 109,
+   "director": "Lee Unkrich, Adrian Molina",
+   "genres": [
+    "Animasi",
+    "Musikal"
+   ],
+   "mood": "Hangat",
+   "line": "Bocah pemimpi musik tersesat di Negeri Orang Mati.",
+   "imdbId": "tt2380307",
+   "poster": "posters/coco.jpg",
+   "posterW": 259,
+   "posterH": 384,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Coco_(2017_film)_poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q5815826"
+   },
+   "imdb": 8.4,
+   "votes": 739580
+  },
+  {
+   "id": "prisoners",
+   "title": "Prisoners",
+   "original": "Prisoners",
+   "core": null,
+   "year": 2013,
+   "runtime": 153,
+   "director": "Denis Villeneuve",
+   "genres": [
+    "Thriller",
+    "Kriminal"
+   ],
+   "mood": "Kelam",
+   "line": "Seorang ayah mengambil jalan sendiri saat putrinya hilang.",
+   "imdbId": "tt1392214",
+   "poster": "posters/prisoners.jpg",
+   "posterW": 259,
+   "posterH": 384,
+   "source": {
+    "file": "https://en.wikipedia.org/wiki/File:Prisoners2013Poster.jpg",
+    "article": "https://en.wikipedia.org/wiki/Prisoners_(2013_film)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3404003"
+   },
+   "imdb": 8.2,
+   "votes": 976198
+  }
+ ]
+}
