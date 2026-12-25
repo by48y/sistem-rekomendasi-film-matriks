@@ -112,7 +112,7 @@ $$\cos(\mathbf{u}, \mathbf{v}) = \frac{\mathbf{u} \cdot \mathbf{v}}{\|\mathbf{u}
 
 Hasil hitungan untuk **Pengguna A** pada matriks awal $R_0$:
 
-| Pasangan | Irisan *Co-Rated* $I(A, v)$ | $\mathbf{u} \cdot \mathbf{v}$ | $\|\mathbf{u}\|$ | $\|\mathbf{v}\|$ | $\cos(A, v)$ |
+| Pasangan | Irisan *Co-Rated* $I(A, v)$ | $\mathbf{u} \cdot \mathbf{v}$ | $\lVert \mathbf{u} \rVert$ | $\lVert \mathbf{v} \rVert$ | $\cos(A, v)$ |
 |---|---|---:|---:|---:|---:|
 | **A – B** | `{F1, F2, F5}` | $5(5)+4(5)+3(2) = 51$ | $\sqrt{50}$ | $\sqrt{54}$ | **0,9815** |
 | **A – C** | `{F1, F2}` | $5(1)+4(2) = 13$ | $\sqrt{41}$ | $\sqrt{5}$ | **0,9080** |
@@ -141,7 +141,7 @@ Selain Mesin Inti di atas, halaman Lab Matriks mengolah matriks aktif $R$ melalu
 | **Determinan & Kontras Singular** | Hasil kali pivot OBE dan aturan Sarrus $3\times 3$ pada submatriks $M$ (`B, E, D` pada `F1, F2, F5`) | $\det(M) = -17 \neq 0$; kontras $M_{\text{singular}}$ ($k_3 = k_1+k_2$) $\Rightarrow \det = 0$ |
 | **Eliminasi Gauss-Jordan (OBE) & SPL** | Penyelesaian $M\cdot \mathbf{w} = \mathbf{b}$ memakai pecahan eksak `Frac(n, d)` dengan FPB Euclid (9 langkah OBE) | $\mathbf{w} = \left[\frac{3}{17},\ 1,\ \frac{9}{17}\right]^T$, uji balik $M\cdot \mathbf{w} = [5,\ 4,\ 3]^T$ |
 | **Ruang Vektor** | Reduksi RREF terhadap $R$ untuk menentukan *rank*, *nullity*, basis kolom pivot, dan uji *span* | $\text{rank}(R) = 5$, $\text{nullity}(R) = 1$, $\mathbf{r}_A \notin \text{span}(\mathbf{r}_B,\dots,\mathbf{r}_E)$ |
-| **Nilai & Vektor Eigen** | *Power iteration* pada matriks kemiripan simetris $S \in \mathbb{R}^{5\times 5}$ hingga $\|\mathbf{v}_k - \mathbf{v}_{k-1}\| < 10^{-10}$ | Konvergen iterasi ke-8, $\lambda_1 = 4{,}5231$, residu $\|S\mathbf{v} - \lambda_1\mathbf{v}\| = 3{,}02\times 10^{-11}$ |
+| **Nilai & Vektor Eigen** | *Power iteration* pada matriks kemiripan simetris $S \in \mathbb{R}^{5\times 5}$ hingga $`\lVert \mathbf{v}_k - \mathbf{v}_{k-1} \rVert < 10^{-10}`$ | Konvergen iterasi ke-8, $\lambda_1 = 4{,}5231$, residu $`\lVert S\mathbf{v} - \lambda_1\mathbf{v} \rVert = 3{,}02\times 10^{-11}`$ |
 | **Transformasi Linear** | Proyeksi $T(\mathbf{r}) = P\cdot \mathbf{r}$ dengan $P \in \mathbb{R}^{2\times 6}$ ke sumbu *Aksi · sains* dan *Drama · animasi* | $T(\mathbf{r}_A) = [4{,}0;\ 0{,}0]$, uji aditivitas $T(\mathbf{r}_A+\mathbf{r}_B) = [8{,}0000;\ 2{,}3333]$ |
 
 ---
